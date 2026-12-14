@@ -1,0 +1,92 @@
+html,body{
+    margin:0;
+    min-height:100%;
+    background:#050805;
+}
+
+body{
+    color:#8dff9a;
+    font-family:"Menlo","Consolas","Osaka-Mono","MS Gothic","Noto Sans Mono CJK JP",monospace;
+    font-size:15px;
+    line-height:1.6;
+    text-shadow:0 0 6px rgba(80,255,120,.35);
+}
+
+/*走査線*/
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background:repeating-linear-gradient(rgba(0,0,0,0) 0 2px, rgba(0,0,0,.22) 2px 3px);
+}
+
+#term{
+    max-width:860px;
+    padding:24px max(18px, env(safe-area-inset-right)) 40vh max(18px, env(safe-area-inset-left));
+}
+
+#out div{
+    white-space:pre-wrap;
+    word-break:break-all;
+}
+
+.dim{
+    color:#3f8a4b;
+}
+.kami{
+    color:#ffd25e;
+    text-shadow:0 0 6px rgba(255,200,80,.35);
+}
+.claude{
+    color:#7fe3ff;
+    text-shadow:0 0 6px rgba(110,220,255,.35);
+}
+.err{
+    color:#ff6b6b;
+}
+.big{
+    color:#c8ffd0;
+}
+
+a, .run{
+    color:inherit;
+    text-decoration:underline;
+    text-underline-offset:3px;
+    cursor:pointer;
+}
+a:hover, .run:hover{
+    background:#8dff9a;
+    color:#050805;
+    text-shadow:none;
+}
+
+#line{
+    display:flex;
+    gap:.6em;
+    margin-top:4px;
+}
+#line.hide{
+    visibility:hidden;
+}
+.ps1{
+    flex:none;
+}
+#cmd{
+    flex:1;
+    min-width:0;
+    background:none;
+    border:0;
+    padding:0;
+    color:inherit;
+    font:inherit;
+    text-shadow:inherit;
+    caret-color:#8dff9a;
+    outline:none;
+}
+
+@media (max-width:520px){
+    body{
+        font-size:13px;
+    }
+}

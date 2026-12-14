@@ -3,23 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#000000">
-<title>ほたる</title>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#050805">
+<title>おしゃべりコーディング — しゃべってたら、できてた。</title>
+<meta name="description" content="かみが Claude と声でおしゃべりしながら作ったサイトを、1回の会話ごとにひとつずつ置いていく場所です。">
+<link rel="stylesheet" href="assets/top.css">
 </head>
 <body>
-<canvas id="sky"></canvas>
+<main id="term" aria-live="polite">
+    <div id="out"></div>
+    <form id="line" autocomplete="off">
+        <label for="cmd" class="ps1">kami@oshaberi:~$</label>
+        <input id="cmd" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="go" aria-label="コマンドを入力">
+    </form>
+</main>
 
-<div id="ui">
-    <span class="title">ほたる</span>
-    <nav>
-        <button data-scene="kawa">川べり</button>
-        <button data-scene="mori">森</button>
-        <button data-scene="tanbo">田んぼ</button>
-        <button data-scene="yami">真っ暗</button>
-    </nav>
-</div>
+<noscript>
+    <p>おしゃべりコーディング</p>
+    <p><a href="talks/01-hotaru/">第1回 ほたる</a></p>
+</noscript>
 
-<script src="hotaru.js"></script>
+<script src="talks.js"></script>
+<script src="assets/top.js"></script>
 </body>
 </html>

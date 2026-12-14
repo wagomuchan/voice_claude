@@ -70,6 +70,19 @@ nav button:focus-visible{
     outline-offset:4px;
 }
 
+a.back{
+    margin-left:auto;
+    color:inherit;
+    font-size:12px;
+    letter-spacing:.2em;
+    text-decoration:none;
+    opacity:.45;
+    transition:opacity .4s;
+}
+a.back:hover{
+    opacity:.85;
+}
+
 body.idle{
     cursor:none;
 }
